@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080817">
+<title>For Vethmi — From Hirusha ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap');
+:root{--pink:#ff9fbd;--gold:#f8dba6;--white:#fff8fb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:#080817;color:var(--white);font-family:'Noto Sans Sinhala',system-ui,sans-serif;overflow-x:hidden}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.scene{position:relative;z-index:1;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:30px 18px}
+.panel{width:min(100%,650px);text-align:center;padding:clamp(26px,6vw,54px) clamp(19px,6vw,52px);border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 25px 100px #0009;backdrop-filter:blur(12px)}
+.kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+h1,h2,.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.05;margin:18px 0;color:#fff}
+h1 em{color:var(--pink);font-style:italic}
+h2{font-size:clamp(32px,8vw,54px);line-height:1.2;color:var(--pink);margin:15px 0}
+p{font-size:15px;line-height:2;color:#e9dce8}
+.small{font-size:12px;color:#b8aabd}
+button{font:600 15px 'Noto Sans Sinhala',sans-serif;border:0;border-radius:999px;padding:14px 24px;cursor:pointer;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+button:focus-visible{outline:2px solid white;outline-offset:4px}
+.primary{color:#28101e;background:linear-gradient(110deg,#ffe4ed,#ff9fbd);box-shadow:0 8px 30px #ff82ad44}
+.secondary{color:#fff;background:#ffffff12;border:1px solid #ffffff38}
+.heart{font-size:46px;color:var(--pink);text-shadow:0 0 30px #ff6eaa;animation:pulse 1.8s infinite}
+#story,#proposal,#answer{display:none}
+.fade{animation:fade .9s ease both}
+.orbit{width:170px;height:170px;border:1px solid #f8dba655;border-radius:50%;margin:25px auto;display:grid;place-items:center;position:relative;box-shadow:0 0 55px #ff9fbd18,inset 0 0 40px #ff9fbd10}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ff9fbd44;border-radius:50%;inset:13px;transform:rotate(35deg) scaleX(1.5)}
+.orbit:after{transform:rotate(-35deg) scaleX(1.5)}
+.orbit span{font-size:48px;z-index:1;text-shadow:0 0 25px #ff6eaa}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+#answer{padding-top:16px}
+#answer h2{color:var(--gold)}
+.signature{margin-top:25px;color:var(--gold);font-family:'DM Serif Display',serif;font-size:25px}
+#musicNote{margin-top:18px}
+.float{position:fixed;z-index:4;bottom:-30px;pointer-events:none;animation:floatUp 5s linear forwards}
+@keyframes pulse{50%{transform:scale(1.14)}}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:420px){.panel{border-radius:22px}.scene{padding:18px 13px}.actions button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<main class="scene">
+<section class="panel" id="intro">
+ <div class="kicker">A little universe, made for you</div>
+ <div class="orbit"><span>♡</span></div>
+ <div class="small">THIS MOMENT IS JUST FOR</div>
+ <h1><em>Vethmi</em></h1>
+ <p>මේ පුංචි තරු පිරුණු ලෝකය ඔයා වෙනුවෙන්මයි.<br>මගේ හිතේ තියෙන දෙයක් කියන්න කලින්,<br>මට ඔයාව පුංචි ගමනක් එක්ක යන්න ඕනේ…</p>
+ <button class="primary" id="begin">ගමන පටන් ගමු ✨</button>
+ <div class="small" id="musicNote">හෙමින් කියවන්න… මේක ඔයා වෙනුවෙන්මයි ❤️</div>
+</section>
+
+<section class="panel" id="story">
+ <div class="kicker">Chapter 01 · A special feeling</div>
+ <div class="heart">✦</div>
+ <h2>සමහර අය අපේ ජීවිතයට එන්නේ…</h2>
+ <p>අපි නොහිතපු වෙලාවක.<br>ඒත් ටිකෙන් ටික එයාලා අපේ දවස්වල ලස්සනම කොටසක් වෙනවා.<br><br>Vethmi, ඔයා මට එහෙම විශේෂ කෙනෙක්.<br>ඔයාගේ හිනාව, ඔයාගේ කතා… ඒ හැමදේම මට වටිනවා.</p>
+ <button class="primary" id="next">ඊළඟට යමු ❤️</button>
+</section>
+
+<section class="panel" id="proposal">
+ <div class="kicker">The question · From Hirusha</div>
+ <div class="orbit"><span>💗</span></div>
+ <h2>Vethmi…</h2>
+ <p>මට ඔයාගෙන් දෙයක් අහන්න තියෙනවා.<br>මගේ හිතේ තියෙන මේ ලස්සන හැඟීම<br>ඔයාත් එක්ක බෙදාගන්න මම කැමතියි.</p>
+ <h2 style="color:#fff;font-size:clamp(27px,7vw,43px)">ඔයා මගේ ආදරේ වෙන්න කැමතිද? ❤️</h2>
+ <div class="actions">
+  <button class="primary" id="yes">ඔව්, කැමතියි ❤️</button>
+  <button class="secondary" id="think">මට ටිකක් හිතන්න ඕනේ 🌷</button>
+ </div>
+ <p class="small">ඔයාගේ උත්තරය මොකක් වුණත්, ඒක මම ගෞරවයෙන් පිළිගන්නවා.</p>
+</section>
+
+<section class="panel" id="answer">
+ <div class="kicker">A moment to remember</div>
+ <div class="heart">❤️</div>
+ <h2 id="answerTitle">මේ මොහොත මට විශේෂයි!</h2>
+ <p id="answerText">Vethmi, මේ පුංචි surprise එක ඔයාගේ මූණට හිනාවක් ගෙනාවා නම් ඒකම මට සතුටක්.</p>
+ <div class="signature">With love, Hirusha</div>
+ <p class="small">ඔයා වෙනුවෙන්ම හදපු පුංචි ලෝකයක් ✨</p>
+</section>
+</main>
+<script>
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');
+let stars=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);stars=Array.from({length:Math.min(180,Math.floor(innerWidth/4))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.5+.25,a:Math.random(),s:Math.random()*.012+.003}))}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);for(const s of stars){s.a+=s.s;if(s.a>1||s.a<.15)s.s*=-1;ctx.fillStyle=`rgba(255,230,244,${Math.max(.15,Math.min(.9,s.a))})`;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill()}requestAnimationFrame(draw)}
+addEventListener('resize',resize);resize();draw();
+const sections=['intro','story','proposal','answer'];
+function show(id){sections.forEach(x=>document.getElementById(x).style.display=x===id?'block':'none');document.getElementById(id).classList.remove('fade');void document.getElementById(id).offsetWidth;document.getElementById(id).classList.add('fade');window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('begin').onclick=()=>show('story');
+document.getElementById('next').onclick=()=>show('proposal');
+function hearts(){for(let i=0;i<38;i++){let e=document.createElement('span');e.className='float';e.textContent=['❤','♡','✨','💗'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*25)+'px';e.style.animationDuration=(3.5+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),8000)}}
+document.getElementById('yes').onclick=()=>{document.getElementById('answerTitle').textContent='අද මගේ ලෝකය තවත් ලස්සනයි!';document.getElementById('answerText').textContent='Vethmi, මට මේ අවස්ථාව දුන්නට ස්තුතියි. අපි දෙන්නාගේ කතාව ලස්සන මතකවලින් පිරෙන්න කියලා මම ප්‍රාර්ථනා කරනවා. ❤️';show('answer');hearts()};
+document.getElementById('think').onclick=()=>{document.getElementById('answerTitle').textContent='කාලය අරගෙන හිතන්න 🌷';document.getElementById('answerText').textContent='Vethmi, ඉක්මන් වෙන්න ඕනේ නැහැ. ඔයාට හිතෙන විදිහට තීරණය කරන්න. ඔයාගේ හැඟීම් මට වැදගත්.';show('answer');hearts()};
+</script>
+</body>
+</html>
